@@ -17,7 +17,7 @@ yara-python = "4.2.3"
 quicksand = "^2.0.13"
 setuptools = ">=78.1.1,<80.0.0"
 python-magic = "^0.4.27"
-pillow = ">=10.2.0,<13.0.0"
+pillow = ">=10.2.0,<14.0.0"
 oletools = "^0.60.1"
 
 
